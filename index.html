@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious — Toko Kue &amp; Roti Artisan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="wrap nav-inner">
+    <a href="#home" class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12c0-4 3-7 8-7s8 3 8 7"/><path d="M3 12h18l-1.5 7a2 2 0 0 1-2 1.6H6.5a2 2 0 0 1-2-1.6L3 12Z"/><path d="M9 8V6M12 7V5M15 8V6"/></svg>
+      Delici<span>ous</span>
+    </a>
+    <nav class="links">
+      <a href="#home" class="active">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Cari produk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="Keranjang belanja">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+        <span class="cart-dot" id="cartCount">0</span>
+      </button>
+      <button class="burger" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">Dipanggang Setiap Pagi</div>
+      <h1>Kue &amp; roti yang bikin<br><em>hari kamu manis</em></h1>
+      <p>Delicious meracik setiap roti dan kue dari bahan pilihan, dipanggang segar tiap hari langsung dari dapur kami untukmu.</p>
+      <div class="btn-row">
+        <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+        <a href="#about" class="btn btn-ghost">
+          Cerita Kami
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-blob"></div>
+      <div class="hero-photo-frame">
+        <img src="hero.jpg" alt="Keranjang roti segar hasil panggangan Delicious">
+      </div>
+      <div class="hero-stamp">Sejak<br>2016</div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
+</section>
+<div class="scallop"></div>
+
+<!-- ===== MENU ===== -->
+<section class="menu section" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Our Menu</div>
+      <h2>Menu Delicious Kami</h2>
+    </div>
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-filter="semua">Semua</button>
+      <button class="menu-tab" data-filter="roti">Roti</button>
+      <button class="menu-tab" data-filter="kue">Kue</button>
+      <button class="menu-tab" data-filter="brownies">Brownies</button>
+    </div>
+    <div class="menu-grid">
+
+      <article class="menu-card" data-category="roti">
+        <div class="menu-photo">
+          <img src="menu-1.jpg" alt="Roti isi krim cokelat">
+          <div class="price-tag"><small>mulai</small><span>15rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Roti</div>
+          <h3>Roti Cokelat Lumer</h3>
+          <p>Roti empuk dengan isian cokelat leleh dan taburan wijen hitam di atasnya.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Roti Cokelat Lumer" data-price="15000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="kue">
+        <div class="menu-photo">
+          <img src="menu-2.jpg" alt="Sepotong kue cokelat lapis">
+          <div class="price-tag"><small>mulai</small><span>28rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Kue</div>
+          <h3>Kue Cokelat Klasik</h3>
+          <p>Lapisan sponge cokelat lembut dengan ganache pekat, dipotong generosa.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Kue Cokelat Klasik" data-price="28000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-card" data-category="brownies">
+        <div class="menu-photo">
+          <img src="menu-3.jpg" alt="Brownies cokelat fudgy">
+          <div class="price-tag"><small>mulai</small><span>20rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Brownies</div>
+          <h3>Brownies Fudgy</h3>
+          <p>Tekstur padat dan lumer di setiap gigitan, dengan rasa cokelat yang intens.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Brownies Fudgy" data-price="20000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- === ROTI 2: Roti Sobek Keju (isi img/menu-4.jpg) === -->
+      <article class="menu-card" data-category="roti">
+        <div class="menu-photo">
+          <img src="menu-4.jpg" alt="Roti Sobek Keju">
+          <div class="price-tag"><small>mulai</small><span>18rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Roti</div>
+          <h3>Roti Sobek Keju</h3>
+          <p>Roti sobek lembut dengan taburan keju melimpah di setiap sisinya.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Roti Sobek Keju" data-price="18000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- === ROTI 3: Croissant Almond (isi img/menu-5.jpg) === -->
+      <article class="menu-card" data-category="roti">
+        <div class="menu-photo">
+          <img src="menu-5.jpg" alt="Croissant Almond">
+          <div class="price-tag"><small>mulai</small><span>17rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Roti</div>
+          <h3>Croissant Almond</h3>
+          <p>Croissant berlapis renyah, ditaburi irisan almond panggang di atasnya.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Croissant Almond" data-price="17000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- === KUE 2: Kue Red Velvet (isi img/menu-6.jpg) === -->
+      <article class="menu-card" data-category="kue">
+        <div class="menu-photo">
+          <img src="menu-6.jpg" alt="Kue Red Velvet">
+          <div class="price-tag"><small>mulai</small><span>30rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Kue</div>
+          <h3>Kue Red Velvet</h3>
+          <p>Sponge merah lembut berpadu cream cheese frosting yang creamy.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Kue Red Velvet" data-price="30000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- === KUE 3: Kue Tiramisu (isi img/menu-7.jpg) === -->
+      <article class="menu-card" data-category="kue">
+        <div class="menu-photo">
+          <img src="menu-7.jpg" alt="Kue Tiramisu">
+          <div class="price-tag"><small>mulai</small><span>32rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Kue</div>
+          <h3>Kue Tiramisu</h3>
+          <p>Lapisan biskuit berkopi dan krim mascarpone lembut, ditaburi bubuk kakao.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Kue Tiramisu" data-price="32000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- === BROWNIES 2: Brownies Keju (isi img/menu-8.jpg) === -->
+      <article class="menu-card" data-category="brownies">
+        <div class="menu-photo">
+          <img src="menu-8.jpg" alt="Brownies Keju">
+          <div class="price-tag"><small>mulai</small><span>22rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Brownies</div>
+          <h3>Brownies Keju</h3>
+          <p>Brownies cokelat legit dengan swirl cream cheese asin gurih di atasnya.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Brownies Keju" data-price="22000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- === BROWNIES 3: Brownies Oreo Crunch (isi img/menu-9.jpg) === -->
+      <article class="menu-card" data-category="brownies">
+        <div class="menu-photo">
+          <img src="menu-9.jpg" alt="Brownies Oreo Crunch">
+          <div class="price-tag"><small>mulai</small><span>23rb</span></div>
+        </div>
+        <div class="menu-body">
+          <div class="cat">Brownies</div>
+          <h3>Brownies Oreo Crunch</h3>
+          <p>Brownies cokelat padat dengan taburan remahan oreo yang renyah.</p>
+          <div class="menu-foot">
+            <div class="stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <button class="add-btn" data-name="Brownies Oreo Crunch" data-price="23000">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+              Tambah
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about section" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo">
+      <img src="about.jpg" alt="Kue buatan tangan Delicious">
+      <div class="about-badge">
+        <div class="num">8+</div>
+        <p>Tahun meracik resep rumahan jadi favorit pelanggan</p>
+      </div>
+    </div>
+    <div class="about-copy">
+      <div class="eyebrow">Cerita Kami</div>
+      <h2>Dari dapur kecil, jadi tempat singgah pecinta manis</h2>
+      <p>Delicious dimulai dari oven rumahan sederhana. Kini kami tetap pegang prinsip yang sama: bahan segar, resep jujur, dan setiap kue dibuat seolah untuk orang tersayang.</p>
+      <div class="feature-list">
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg></div>
+          <div><h4>Segar Tiap Hari</h4><p>Dipanggang pagi, langsung dari oven ke etalase.</p></div>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7l-9 9-5-5"/></svg></div>
+          <div><h4>Bahan Pilihan</h4><p>Mentega, cokelat, dan tepung dari mitra tepercaya.</p></div>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="14" height="12" rx="2"/><path d="M17 10h2.5a1.5 1.5 0 0 1 1.5 1.5V16a1.5 1.5 0 0 1-1.5 1.5H17"/><circle cx="7.5" cy="19" r="1.3"/><circle cx="14" cy="19" r="1.3"/></svg></div>
+          <div><h4>Antar Cepat</h4><p>Pesan hari ini, sampai dalam hitungan jam.</p></div>
+        </div>
+        <div class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21c1.5-4 4-6 8-6s6.5 2 8 6"/><circle cx="12" cy="8" r="4"/></svg></div>
+          <div><h4>Dibuat Tangan</h4><p>Setiap dekorasi dikerjakan langsung oleh baker kami.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA / CONTACT ===== -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>Lapar? Pesan kue favoritmu hari ini juga.</h2>
+      <a href="https://wa.me/6281234567890?text=Halo%20Delicious%2C%20saya%20mau%20pesan%20kue" class="btn btn-primary" target="_blank" rel="noopener">Pesan Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12c0-4 3-7 8-7s8 3 8 7"/><path d="M3 12h18l-1.5 7a2 2 0 0 1-2 1.6H6.5a2 2 0 0 1-2-1.6L3 12Z"/></svg>
+          Delici<span style="color:var(--gold)">ous</span>
+        </a>
+        <p>Toko kue &amp; roti artisan yang dipanggang segar setiap hari dengan bahan pilihan.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 9h3V6h-3a4 4 0 0 0-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2a1 1 0 0 1 1-1Z"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20l1.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Navigasi</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Menu</h5>
+        <ul>
+          <li><a href="#menu">Roti</a></li>
+          <li><a href="#menu">Kue</a></li>
+          <li><a href="#menu">Brownies</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Hubungi Kami</h5>
+        <ul>
+          <li>Jl. Melati No. 12, Bandung</li>
+          <li>+62 812 3456 7890</li>
+          <li>halo@delicious.co.id</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Delicious. Semua hak dilindungi.</span>
+      <span>Dibuat dengan ❤ untuk pecinta kue</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== CART PANEL ===== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-panel-head">
+    <h3>Keranjang Kamu</h3>
+    <button class="cart-close" id="cartClose" aria-label="Tutup keranjang">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Keranjang masih kosong. Yuk tambah menu favoritmu!</p>
+  </div>
+  <div class="cart-panel-foot">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cartTotal">Rp 0</span>
+    </div>
+    <a href="#" id="cartCheckout" class="btn btn-primary" style="width:100%; justify-content:center;" target="_blank" rel="noopener">
+      Pesan via WhatsApp
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 20l1.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+    </a>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
